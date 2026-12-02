@@ -4,3 +4,4 @@
 - [x] Página "Arma tu PC" personalizado
 - [x] Página de contacto
 - [x] Agregar DualSense ($280.000), power bank Auskang ($220.000) y teclado Shiva K512 ($170.000), con fotos y 3 unidades de cada uno. Importados en Lovable Cloud; fotos, precios y agregado al carrito verificados en la tienda.
+- [x] Corregir las fotos importadas para Vercel: enlaces completos guardados en inventario y archivo de importación, con acceso público verificado sin cambiar permisos. Falta el enlace de Vercel para verificar esa página directamente.
