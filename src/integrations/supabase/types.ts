@@ -20,18 +20,19 @@ export type Database = {
           customer_name: string
           customer_phone: string
           id: string
-          items: Json
+          items: NonNullable<Json>
           reference: string
           status: string
           total: number
           wompi_transaction_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_name?: string
           customer_phone?: string
           id?: string
-          items?: Json
+          items?: NonNullable<Json>
           reference: string
           status?: string
           total?: number
@@ -42,7 +43,7 @@ export type Database = {
           customer_name?: string
           customer_phone?: string
           id?: string
-          items?: Json
+          items?: NonNullable<Json>
           reference?: string
           status?: string
           total?: number
@@ -62,6 +63,7 @@ export type Database = {
           price: number
           stock: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           category?: string
@@ -92,6 +94,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
