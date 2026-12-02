@@ -12,6 +12,10 @@ export const Route = createFileRoute("/_authenticated/admin")({
     meta: [
       { title: "Panel de administración · NEXUS Tecnología" },
       { name: "description", content: "Gestión de inventario, precios y fotos de NEXUS." },
+      { property: "og:title", content: "Panel de administración · NEXUS Tecnología" },
+      { property: "og:description", content: "Gestión de inventario, precios y fotos de NEXUS." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Admin,
@@ -101,7 +105,10 @@ function Admin() {
   const remove = async (r: Row) => {
     if (!window.confirm(`¿Eliminar "${r.name}"?`)) return;
     const { error } = await supabase.from("products").delete().eq("id", r.id);
-    if (error) return toast.error(error.message);
+    if (error) {
+      toast.error(error.message);
+      return;
+    }
     toast.success("Producto eliminado");
     refresh();
   };

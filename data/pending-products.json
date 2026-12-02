@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Control inalámbrico PS5 DualSense",
+    "category": "Accesorios",
+    "description": "Control DualSense con respuesta háptica, gatillos adaptativos y micrófono integrado.",
+    "price": 280000,
+    "stock": 3,
+    "image_url": "/__l5e/assets-v1/4a229c29-827f-468d-b02a-7c39b7e9f9e0/control-dualsense.jpeg",
+    "active": true
+  },
+  {
+    "name": "Power bank magnético Auskang WT-1033",
+    "category": "Accesorios",
+    "description": "Batería portátil magnética de 10000 mAh, carga de 5 V.",
+    "price": 220000,
+    "stock": 3,
+    "image_url": "/__l5e/assets-v1/de47f392-e294-4690-a00d-314babc82e71/power-bank-auskang.jpeg",
+    "active": true
+  },
+  {
+    "name": "Teclado Redragon Shiva K512",
+    "category": "Accesorios",
+    "description": "Teclado con retroiluminación RGB, 6 teclas macro, controles multimedia y reposamuñecas desmontable.",
+    "price": 170000,
+    "stock": 3,
+    "image_url": "/__l5e/assets-v1/d0fc8b43-df35-4979-a7ae-c7a125c8d49a/teclado-redragon-shiva.jpg",
+    "active": true
+  }
+]

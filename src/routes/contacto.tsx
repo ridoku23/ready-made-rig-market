@@ -10,6 +10,8 @@ export const Route = createFileRoute("/contacto")({
       { name: "description", content: "Escríbenos por WhatsApp al 301 600 0986 para dudas, cotizaciones y soporte." },
       { property: "og:title", content: "Contacto · NEXUS" },
       { property: "og:description", content: "Resolvemos tus dudas de ensamble, compras y soporte." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Contacto,

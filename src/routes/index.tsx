@@ -12,6 +12,8 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Mantenimiento, reparación, ensamblaje de PC y venta de partes con envíos a todo Colombia." },
       { property: "og:title", content: "NEXUS Tecnología · Computadores" },
       { property: "og:description", content: "Tecnología e innovación en tus manos. Servicio técnico y tienda de PC." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,

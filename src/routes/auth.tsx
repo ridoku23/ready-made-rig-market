@@ -8,6 +8,10 @@ export const Route = createFileRoute("/auth")({
     meta: [
       { title: "Acceso administrador · NEXUS Tecnología" },
       { name: "description", content: "Ingreso al panel de administración de NEXUS Tecnología." },
+      { property: "og:title", content: "Acceso administrador · NEXUS Tecnología" },
+      { property: "og:description", content: "Ingreso al panel de administración de NEXUS Tecnología." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: AuthPage,

@@ -17,6 +17,8 @@ export const Route = createFileRoute("/servicios")({
       { name: "description", content: "Mantenimiento preventivo y correctivo, reparación, ensamblaje de PC y soporte técnico." },
       { property: "og:title", content: "Servicios técnicos · NEXUS" },
       { property: "og:description", content: "Reparación, mantenimiento y ensamble de computadores." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Servicios,

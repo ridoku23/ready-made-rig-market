@@ -10,6 +10,8 @@ export const Route = createFileRoute("/citas")({
       { name: "description", content: "Agenda mantenimiento, reparación o el ensamble de tu PC a medida." },
       { property: "og:title", content: "Agenda tu cita · NEXUS" },
       { property: "og:description", content: "Reserva servicio técnico o ensamble de computador." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Citas,

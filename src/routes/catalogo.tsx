@@ -11,6 +11,8 @@ export const Route = createFileRoute("/catalogo")({
       { name: "description", content: "Compra PC ensamblados, componentes y accesorios con envío a todo Colombia." },
       { property: "og:title", content: "Catálogo NEXUS Tecnología" },
       { property: "og:description", content: "PC ensamblados, componentes y accesorios." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Catalogo,

@@ -9,6 +9,8 @@ export const Route = createFileRoute("/arma-tu-pc")({
       { name: "description", content: "Elige procesador, RAM, gráfica y más. Te lo ensamblamos y enviamos a todo Colombia." },
       { property: "og:title", content: "Arma tu PC · NEXUS" },
       { property: "og:description", content: "Personaliza tu computador pieza por pieza." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Builder,

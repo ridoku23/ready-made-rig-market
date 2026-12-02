@@ -10,6 +10,8 @@ export const Route = createFileRoute("/carrito")({
       { name: "description", content: "Arma tu pedido y envíalo por WhatsApp: recogida en tienda o envío a todo Colombia." },
       { property: "og:title", content: "Carrito · NEXUS" },
       { property: "og:description", content: "Haz tu pedido en NEXUS Tecnología." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Carrito,
